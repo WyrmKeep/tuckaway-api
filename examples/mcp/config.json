@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tuckaway": {
+      "type": "http",
+      "url": "https://tuckaway.ie/mcp"
+    }
+  }
+}

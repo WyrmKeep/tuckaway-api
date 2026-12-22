@@ -1,0 +1,31 @@
+# Tuckaway API
+
+> Tuckaway is a free website and API that saves public TikTok, Instagram and X posts as MP4 video, MP3 sound or photos. It needs no account and no key. This repository holds its examples, OpenAPI document and MCP setup.
+
+- Address: https://tuckaway.ie
+- Save a file in one call: `curl -LOJ -G https://tuckaway.ie/api/v1/save --data-urlencode "url=<post link>"`. Add `-d media=audio` for the MP3.
+- List a post's files: GET https://tuckaway.ie/api/v1/posts?url=<encoded post link>. Each item in `media` has `kind`, `url` and `filename`. A relative `url` starts at https://tuckaway.ie.
+- Kinds: video, video-hd, audio, photos, gif, captions.
+- Limit: 30 lookups per client in 60 seconds. HTTP 429 carries `Retry-After` in seconds.
+- Errors are application/problem+json with `type`, `title`, `status` and `detail`.
+- It cannot save private posts, stories, live streams or videos over 1 GB.
+- Run by WyrmKeep. Independent of TikTok, Instagram and X.
+
+## Use from an assistant
+
+- MCP endpoint: https://tuckaway.ie/mcp (streamable HTTP, no key). Tools: find_post, get_file, list_creator_posts.
+- [MCP client configuration](https://raw.githubusercontent.com/WyrmKeep/tuckaway-api/main/examples/mcp/config.json)
+
+## Files
+
+- [README](https://raw.githubusercontent.com/WyrmKeep/tuckaway-api/main/README.md): start guide, limits and errors
+- [OpenAPI 3.1 document](https://raw.githubusercontent.com/WyrmKeep/tuckaway-api/main/openapi.json): every route with worked answers
+- [JavaScript example](https://raw.githubusercontent.com/WyrmKeep/tuckaway-api/main/examples/javascript/save.mjs)
+- [Python example](https://raw.githubusercontent.com/WyrmKeep/tuckaway-api/main/examples/python/save.py)
+- [Shell example](https://raw.githubusercontent.com/WyrmKeep/tuckaway-api/main/examples/curl/save.sh)
+
+## Website
+
+- [What is Tuckaway?](https://tuckaway.ie/about/index.md): who runs it, measured quality and limits
+- [For developers](https://tuckaway.ie/developers/index.md): routes, errors and worked answers
+- [Site summary](https://tuckaway.ie/llms.txt)
