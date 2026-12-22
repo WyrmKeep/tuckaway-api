@@ -7,6 +7,6 @@ base="${base%/}"
 tmp="$(mktemp)"
 trap 'rm -f "$tmp"' EXIT
 
-curl -fsS "$base/openapi.json" -o "$tmp"
+curl -fsS "$base/openapi.json" | jq . > "$tmp"
 mv "$tmp" "$root/openapi.json"
 echo "updated openapi.json from $base/openapi.json"
