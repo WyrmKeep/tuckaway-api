@@ -11,9 +11,6 @@ Save public TikTok, Instagram and X posts from your own code, or let your AI ass
 
 You send a link. You get the video as an MP4, the sound as an MP3, or the photos.
 
-> [!NOTE]
-> [tuckaway.ie](https://tuckaway.ie) opens to the public very soon. Until then, these examples get no answer.
-
 ## Save your first video
 
 You need only `curl`. Paste this into a terminal:
