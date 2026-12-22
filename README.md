@@ -73,17 +73,31 @@ JavaScript runs on Node 20 or newer, Bun or Deno. Python needs version 3, and th
 
 ## Give it to your AI assistant
 
-Tuckaway is also an [MCP](https://modelcontextprotocol.io) server, so an assistant can find and save posts by itself.
+Copy this note and paste it into Claude Code, Codex, Cursor or another agent that can change its own settings. It does the setup.
 
-In Claude Code, run this once:
+```text
+Set up Tuckaway for me. It saves public posts from TikTok, Instagram and X as video, MP3 or photos. No account, no key.
 
-```sh
-claude mcp add --transport http tuckaway https://tuckaway.ie/mcp
+1. Add this MCP server to the app you are running in, for all my projects. Keep my other settings as they are.
+Name: tuckaway
+Type: remote, streamable HTTP
+Address: https://tuckaway.ie/mcp
+
+2. Test it: look up https://www.tiktok.com/@nike/video/7720322846550969613 and tell me who posted it. Do not download it.
+
+3. Tell me what you changed and whether I need to restart.
+
+When I send you a post link to save, use find_post, then get_file, and download the file into the folder we are working in, under the name it gives.
+
+If this app cannot add MCP servers, save posts with this instead:
+curl -LOJ -G https://tuckaway.ie/api/v1/save --data-urlencode "url=<post link>"
+
+Guide: https://tuckaway.ie/developers/index.md
 ```
 
 Then ask for what you want, for example: *"Get me the sound of this TikTok"*, with the link.
 
-For another assistant, add this to its MCP settings ([the same file](examples/mcp/config.json)):
+To set it up by hand, or in the Claude and ChatGPT chat apps, follow [the steps for your app](https://tuckaway.ie/developers/#connect). Most apps take [this file](examples/mcp/config.json) in their [MCP](https://modelcontextprotocol.io) settings:
 
 ```json
 {"mcpServers":{"tuckaway":{"type":"http","url":"https://tuckaway.ie/mcp"}}}
