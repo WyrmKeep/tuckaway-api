@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/tuck-banner-dark.svg">
-    <img src="assets/tuck-banner-light.svg" width="880" height="275" alt="Tuck, a small sleepy dormouse with a satchel, holds a stamp with a play sign. Beside him, a keepsake box holds a music stamp and a photo stamp, and a tag with two curly brackets hangs from it.">
+    <img src="assets/tuck-banner-light.svg" width="880" alt="Tuck, a small cream dormouse, peeks out of a keepsake box labelled Tuckaway. Around him are a video stamp, a photo stamp, a music stamp and a paper tag with two curly brackets.">
   </picture>
 </p>
 
