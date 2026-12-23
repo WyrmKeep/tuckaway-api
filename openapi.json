@@ -159,129 +159,100 @@
         }
       },
       "FoundGallery": {
-        "summary": "A public gallery post from X, as returned by the service",
+        "summary": "The public @TopHeroes_ X post with a photo and a video, as returned by the service",
         "value": {
-          "caption": "Four frames from one afternoon in the studio.",
-          "cover": "/api/v1/posts/gallery/x.1871234567890123456/cover",
-          "expires_at": "2026-12-18T13:52:04Z",
-          "handle": "@studio",
-          "id": "x.1871234567890123456",
+          "caption": "Forgot to close\nMy heroes solo level up in my phone\n\n✨Unlock the fog, discover new lands, expand your empire!",
+          "cover": "/api/v1/posts/gallery/x.2001950365332455490/cover",
+          "expires_at": "2026-12-23T14:54:33Z",
+          "handle": "@TopHeroes_",
+          "id": "x.2001950365332455490",
           "items": [
             {
-              "filename": "tuckaway-studio-x.1871234567890123456-1.jpg",
-              "height": 1350,
+              "filename": "Forgot to close My heroes solo level up in my phone ✨Unlock - TopHeroes_ - X - 1.jpg",
+              "height": 246,
               "index": 1,
               "kind": "photo",
               "mime": "image/jpeg",
-              "url": "/api/v1/posts/gallery/x.1871234567890123456/items/1",
-              "width": 1080
+              "url": "/api/v1/posts/gallery/x.2001950365332455490/items/1",
+              "width": 246
             },
             {
               "codec": "h264",
-              "duration_s": 12.5,
-              "filename": "tuckaway-studio-x.1871234567890123456-2.mp4",
+              "duration_s": 30.278,
+              "filename": "Forgot to close My heroes solo level up in my phone ✨Unlock - TopHeroes_ - X - 2.mp4",
               "has_audio": true,
               "height": 720,
               "index": 2,
               "kind": "video",
               "mime": "video/mp4",
-              "poster": "/api/v1/posts/gallery/x.1871234567890123456/items/2/cover",
-              "url": "/api/v1/posts/gallery/x.1871234567890123456/items/2",
-              "width": 1280
-            },
-            {
-              "filename": "tuckaway-studio-x.1871234567890123456-3.jpg",
-              "height": 1350,
-              "index": 3,
-              "kind": "photo",
-              "mime": "image/jpeg",
-              "url": "/api/v1/posts/gallery/x.1871234567890123456/items/3",
-              "width": 1080
-            },
-            {
-              "filename": "tuckaway-studio-x.1871234567890123456-4.jpg",
-              "height": 1350,
-              "index": 4,
-              "kind": "photo",
-              "mime": "image/jpeg",
-              "url": "/api/v1/posts/gallery/x.1871234567890123456/items/4",
-              "width": 1080
+              "poster": "/api/v1/posts/gallery/x.2001950365332455490/items/2/cover",
+              "url": "/api/v1/posts/gallery/x.2001950365332455490/items/2",
+              "width": 720
             }
           ],
           "kind": "gallery",
           "media": [
             {
-              "count": 4,
-              "filename": "tuckaway-studio-x.1871234567890123456.zip",
+              "count": 2,
+              "filename": "Forgot to close My heroes solo level up in my phone ✨Unlock - TopHeroes_ - X.zip",
               "kind": "photos",
               "mime": "application/zip",
-              "url": "/api/v1/posts/gallery/x.1871234567890123456/files/photos"
+              "url": "/api/v1/posts/gallery/x.2001950365332455490/files/photos"
             },
             {
-              "filename": "tuckaway-studio-x.1871234567890123456.mp3",
+              "filename": "Forgot to close My heroes solo level up in my phone ✨Unlock - TopHeroes_ - X.mp3",
               "kind": "audio",
               "mime": "audio/mpeg",
-              "url": "/api/v1/posts/gallery/x.1871234567890123456/files/audio"
+              "url": "/api/v1/posts/gallery/x.2001950365332455490/files/audio"
             }
           ],
           "platform": "x"
         }
       },
       "FoundInstagramGallery": {
-        "summary": "A public @natgeo Instagram gallery post, as returned by the service",
+        "summary": "The public @instagram gallery post with two videos, as returned by the service",
         "value": {
-          "caption": "National Geographic photographers ventured to places far and wide to capture the year’s most fascinating images.",
-          "cover": "/api/v1/posts/gallery/ig.Df147tCiAyB/cover",
-          "expires_at": "2026-12-21T12:00:00Z",
-          "handle": "@natgeo",
-          "id": "ig.Df147tCiAyB",
+          "caption": "Looking for the purr-fect way to honor a feline companion in your life? These dolls by Rachel Brown (@moonwhiskersdolls) are handmade to look like people’s cats wearing fancy costumes. Each custom doll takes at least 100 hours of work, including sculpting, painting and sewing. Rachel’s first cat doll was based on someone close to her own heart, Hunter, her family pet of 19 years. “When he passed away four years ago, he was begging to be immortalized through art,” she says.\nAfter working as a junior model maker for the Wes Anderson film, “Isle of Dogs,” Rachel gained the confidence to pursue her own creations. In cats, Rachel found some wonderful muses. “Whether obnoxiously aloof or desperate for attention, cats always have such strong, individual personalities,” she says. “When I ask a client what they imagine their cat would wear based on their personality, they always have an answer.”\nToday on our story, see why these dolls are the cat’s meow.\nVideos by @moonwhiskersdolls",
+          "cover": "/api/v1/posts/gallery/ig.BtOvDOfhvRr/cover",
+          "expires_at": "2026-12-23T14:54:36Z",
+          "handle": "@instagram",
+          "id": "ig.BtOvDOfhvRr",
           "items": [
             {
-              "filename": "National Geographic photographers ventured to places far and - natgeo - Instagram - 1.jpg",
-              "height": 1350,
+              "codec": "h264",
+              "duration_s": 26.0,
+              "filename": "Looking for the purr-fect way to honor a feline companion in - instagram - Instagram - 1.mp4",
+              "has_audio": false,
+              "height": 640,
               "index": 1,
-              "kind": "photo",
-              "mime": "image/jpeg",
-              "url": "/api/v1/posts/gallery/ig.Df147tCiAyB/items/1",
-              "width": 1080
+              "kind": "video",
+              "mime": "video/mp4",
+              "poster": "/api/v1/posts/gallery/ig.BtOvDOfhvRr/items/1/cover",
+              "url": "/api/v1/posts/gallery/ig.BtOvDOfhvRr/items/1",
+              "width": 640
             },
             {
               "codec": "h264",
-              "duration_s": 12.5,
-              "filename": "National Geographic photographers ventured to places far and - natgeo - Instagram - 2.mp4",
-              "has_audio": true,
-              "height": 1350,
+              "duration_s": 31.0,
+              "filename": "Looking for the purr-fect way to honor a feline companion in - instagram - Instagram - 2.mp4",
+              "has_audio": false,
+              "height": 640,
               "index": 2,
               "kind": "video",
               "mime": "video/mp4",
-              "poster": "/api/v1/posts/gallery/ig.Df147tCiAyB/items/2/cover",
-              "url": "/api/v1/posts/gallery/ig.Df147tCiAyB/items/2",
-              "width": 1080
-            },
-            {
-              "filename": "National Geographic photographers ventured to places far and - natgeo - Instagram - 3.jpg",
-              "height": 1856,
-              "index": 3,
-              "kind": "photo",
-              "mime": "image/jpeg",
-              "url": "/api/v1/posts/gallery/ig.Df147tCiAyB/items/3",
-              "width": 2046
+              "poster": "/api/v1/posts/gallery/ig.BtOvDOfhvRr/items/2/cover",
+              "url": "/api/v1/posts/gallery/ig.BtOvDOfhvRr/items/2",
+              "width": 640
             }
           ],
           "kind": "gallery",
           "media": [
             {
-              "count": 3,
-              "filename": "National Geographic photographers ventured to places far and - natgeo - Instagram.zip",
+              "count": 2,
+              "filename": "Looking for the purr-fect way to honor a feline companion in - instagram - Instagram.zip",
               "kind": "photos",
               "mime": "application/zip",
-              "url": "/api/v1/posts/gallery/ig.Df147tCiAyB/files/photos"
-            },
-            {
-              "filename": "National Geographic photographers ventured to places far and - natgeo - Instagram.mp3",
-              "kind": "audio",
-              "mime": "audio/mpeg",
-              "url": "/api/v1/posts/gallery/ig.Df147tCiAyB/files/audio"
+              "url": "/api/v1/posts/gallery/ig.BtOvDOfhvRr/files/photos"
             }
           ],
           "platform": "instagram"
@@ -2378,7 +2349,7 @@
     },
     "/api/v1/posts/gallery/{id}/items/{n}/cover": {
       "get": {
-        "description": "Returns the platform thumbnail for a video item in a TikTok, Instagram or X gallery post, proxied from the platform and cached for six hours. A photo item has no poster and answers 404 /problems/no-such-file. Example: GET /api/v1/posts/gallery/7412345678901234567/items/2/cover answers 200 with Content-Type: image/jpeg and Cache-Control: public, max-age=21600.",
+        "description": "Returns the platform thumbnail for a video item in a TikTok, Instagram or X gallery post, proxied from the platform and cached for six hours. A photo item has no poster and answers 404 /problems/no-such-file. Example: GET /api/v1/posts/gallery/x.2001950365332455490/items/2/cover answers 200 with Content-Type: image/jpeg and Cache-Control: public, max-age=21600.",
         "operationId": "getGalleryItemCover",
         "parameters": [
           {
