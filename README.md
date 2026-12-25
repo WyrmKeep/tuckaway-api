@@ -177,6 +177,6 @@ More detail is on the [developers page](https://tuckaway.ie/developers/).
 
 Save only what you have the right to keep. Tuckaway is independent, and TikTok, Instagram and X do not run or endorse it. [What is Tuckaway?](https://tuckaway.ie/about/) tells you more.
 
-Made by [WyrmKeep](https://github.com/WyrmKeep). Questions and problems: `wyrmkeepcontent@gmail.com`.
+Made by [WyrmKeep](https://github.com/WyrmKeep). Questions and problems: `hello@tuckaway.ie`.
 
 The code here is under the [MIT licence](LICENSE), so use it however you like. Tuck the dormouse and the Tuckaway name are not part of that licence.
